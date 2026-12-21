@@ -97,7 +97,29 @@ Ingest domain expertise at scale, build GPU-accelerated relationship graphs with
 [![Tests](https://img.shields.io/badge/Tests-1006_passing-brightgreen?style=for-the-badge)](https://github.com/NathanMaine/neuralforge)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)](https://github.com/NathanMaine/neuralforge/blob/main/LICENSE)
 
-## 4 · CMMC Compliance AI
+## 4 · Work Brain Trust
+
+**A knowledge sidecar for messy document folders. It answers with the list of source documents, knows which version of a document is current, and tells you when two documents disagree.**
+
+A real work folder holds `Proposal_v1.10` next to `Proposal_v1.12`, a copy named final, and an archive folder nobody cleaned. Ask an ordinary retrieval system for the budget and it quotes whichever passage sits closest in embedding space, which is often the one that was replaced. Work Brain Trust reads the version numbers and the archive folders, puts current documents first, marks older ones `(superseded)`, and ends every answer with a `[Sources]` list of the actual files. When a document is added or changes, it is checked against the rest, and conflicting dates, owners, numbers or decisions are flagged.
+
+| What you get | How | What it means |
+|---|---|---|
+| Source-cited answers | Every reply ends with the documents it drew from | You can open the file and check |
+| Version awareness | `v1.10` vs `v1.12` and `archive` folders are told apart | Current documents come first, older figures are named as superseded |
+| Conflict flags | A check runs when a document is added or changes | Disagreements surface before someone acts on them |
+| Measured, not admired | Golden questions with known answers, scored against the running app | A change that breaks an answer shows up as a number |
+| Any model server | OpenAI-compatible: your company gateway, vLLM, Ollama, LM Studio or llama.cpp | Run it on a server you host and no document text leaves your network |
+
+Search is 70% vectors and 30% BM25, optionally reranked. It also answers on an OpenAI-compatible chat endpoint, so Open WebUI works against it, and exposes 23 MCP tools for Claude Code and other MCP clients. The knowledge folder is mounted read-only and the service binds to `127.0.0.1`.
+
+Two things it does not hide. Indexing sends your document text to whichever AI service you configure, so the README says to confirm your organization allows that before you point it at work data. And version-sensitive answers can still go wrong on a small model, so the repo documents the limits and tells you to spot-check them. It is a personal project, not affiliated with or supported by any employer, and a derivative of NeuralForge above, reworked for document folders instead of expert corpora. 1,892 tests.
+
+[![GitHub](https://img.shields.io/badge/GitHub-2nd--brain--for--work--enviroment-blue?style=for-the-badge&logo=github)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment)
+[![Tests](https://img.shields.io/badge/Tests-1892_passing-brightgreen?style=for-the-badge)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment/blob/main/LICENSE)
+
+## 5 · CMMC Compliance AI
 
 **13 fine-tuned LLMs across 8 architectures (7B-72B) for cybersecurity compliance: CMMC 2.0, NIST 800-171, HIPAA. Served fully air-gapped, because the organizations that need compliance AI most are the ones that cannot send data to a cloud API.**
 
@@ -106,7 +128,7 @@ Flagship: Gemma 4 31B (eval loss 0.4517). QLoRA/DoRA fine-tuning, GGUF export, O
 [![GitHub](https://img.shields.io/badge/GitHub-cmmc--compliance--ai--model-blue?style=for-the-badge&logo=github)](https://github.com/NathanMaine/cmmc-compliance-ai-model)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Nathan--Maine-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Nathan-Maine)
 
-## 5 · Promptx
+## 6 · Promptx
 
 **Turns a vague request into an explicit work order, so local coding models execute instead of guessing.**
 
@@ -116,7 +138,7 @@ So Promptx splits the job. A cheap, fast cloud model (~$0.10 per million tokens)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Promptx-blue?style=for-the-badge&logo=github)](https://github.com/NathanMaine/Promptx)
 
-## 6 · Gauntletx
+## 7 · Gauntletx
 
 <a href="https://github.com/NathanMaine/gauntletx">
   <img src="https://raw.githubusercontent.com/NathanMaine/.github/main/profile/gauntletx-banner.jpeg" alt="Gauntletx: run the prompt until the weak parts fall off" width="100%">
@@ -128,7 +150,7 @@ Most prompt work is one-shot: write a prompt, eyeball the output, ship it. The G
 
 [![GitHub](https://img.shields.io/badge/GitHub-gauntletx-blue?style=for-the-badge&logo=github)](https://github.com/NathanMaine/gauntletx)
 
-## 7 · Qwen Code 401 Field Guide
+## 8 · Qwen Code 401 Field Guide
 
 **Qwen Code's 401 "invalid access token or token expired" is almost always the wrong endpoint, not a dead key.**
 
