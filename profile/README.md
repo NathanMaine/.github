@@ -117,10 +117,10 @@ A real work folder holds `Proposal_v1.10` next to `Proposal_v1.12`, a copy named
 
 Search is 70% vectors and 30% BM25, optionally reranked. It also answers on an OpenAI-compatible chat endpoint, so Open WebUI works against it, and exposes 23 MCP tools for Claude Code and other MCP clients. The knowledge folder is mounted read-only and the service binds to `127.0.0.1`.
 
-Two things it does not hide. Indexing sends your document text to whichever AI service you configure, so the README says to confirm your organization allows that before you point it at work data. And version-sensitive answers can still go wrong on a small model, so the repo documents the limits and tells you to spot-check them. It is a personal project, not affiliated with or supported by any employer, and a derivative of NeuralForge above, reworked for document folders instead of expert corpora. 1,892 tests.
+Two things it does not hide. Indexing sends your document text to whichever AI service you configure, so the README says to confirm your organization allows that before you point it at work data. And version-sensitive answers can still go wrong on a small model, so the repo documents the limits and tells you to spot-check them. It is a personal project, not affiliated with or supported by any employer, and a derivative of NeuralForge above, reworked for document folders instead of expert corpora. 1,947 tests.
 
 [![GitHub](https://img.shields.io/badge/GitHub-2nd--brain--for--work--enviroment-blue?style=for-the-badge&logo=github)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment)
-[![Tests](https://img.shields.io/badge/Tests-1892_passing-brightgreen?style=for-the-badge)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment)
+[![Tests](https://img.shields.io/badge/Tests-1947_passing-brightgreen?style=for-the-badge)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://github.com/NathanMaine/2nd-brain-for-work-enviroment/blob/main/LICENSE)
 
 ## 5 · CMMC Compliance AI
