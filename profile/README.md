@@ -99,6 +99,10 @@ Ingest domain expertise at scale, build GPU-accelerated relationship graphs with
 
 ## 4 · Work Brain Trust
 
+<a href="https://github.com/NathanMaine/2nd-brain-for-work-enviroment">
+  <img src="https://raw.githubusercontent.com/NathanMaine/.github/main/profile/2nd-brain-banner.jpeg" alt="Work Brain Trust: a pile of versioned documents sorted so the current one rises, older versions are stamped superseded, and the answer links to cited sources" width="100%">
+</a>
+
 **A knowledge sidecar for messy document folders. It answers with the list of source documents, knows which version of a document is current, and tells you when two documents disagree.**
 
 A real work folder holds `Proposal_v1.10` next to `Proposal_v1.12`, a copy named final, and an archive folder nobody cleaned. Ask an ordinary retrieval system for the budget and it quotes whichever passage sits closest in embedding space, which is often the one that was replaced. Work Brain Trust reads the version numbers and the archive folders, puts current documents first, marks older ones `(superseded)`, and ends every answer with a `[Sources]` list of the actual files. When a document is added or changes, it is checked against the rest, and conflicting dates, owners, numbers or decisions are flagged.
