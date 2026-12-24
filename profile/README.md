@@ -282,7 +282,7 @@ Full suite: [agentic-ai-portfolio](https://github.com/NathanMaine/agentic-ai-por
 | **smallest-ai-tutorial** | 4 neural networks from scratch in pure Python (MLP, LSTM, Transformer, BitNet). 273 tests | [Repo](https://github.com/NathanMaine/smallest-ai-tutorial) |
 | **smallest-ai-built-from-the-ground-up** | Full project: all 4 architectures, C export for ESP32, ARM QEMU verification | [Repo](https://github.com/NathanMaine/smallest-ai-built-from-the-ground-up) |
 
-**Claude Code Plugin Marketplace:** [14 published plugins](https://github.com/NathanMaine/memoriant-marketplace) for AI-powered development workflows: architecture review, load testing, documentation drift detection, governance compilation, test coverage analysis, eval sandboxes, and more.
+**Claude Code Plugin Marketplace:** [11 published plugins](https://github.com/NathanMaine/memoriant-marketplace) for AI-powered development workflows: architecture review, load testing, documentation drift detection, governance compilation, test coverage analysis, and more.
 
 </details>
 
