@@ -245,12 +245,9 @@ Training the best language model in 16MB on 8xH100s. Implemented all 7 of OpenAI
 
 | Project | What It Does | Link |
 | --- | --- | --- |
-| **Evaluation Sandbox** | Doer/Judge/Adversary/Observer holdout scenario evaluation | [Repo](https://github.com/NathanMaine/agentic-evaluation-sandbox) |
 | **Blind Scenario Testing** | Black-box behavioral testing of live API systems, 151 tests | [Repo](https://github.com/NathanMaine/blind-scenario-testing) |
 | **Promptx** | Vague request to explicit work order for local coding agents | [Repo](https://github.com/NathanMaine/Promptx) |
 | **Self-Healing Workflows** | Retry logic, fallback chains, circuit breakers for agent tasks | [Repo](https://github.com/NathanMaine/self-healing-agentic-workflows) |
-| **Temporal Executive Agent** | Dependency-ordered planning and execution with state tracking | [Repo](https://github.com/NathanMaine/temporal-executive-agent) |
-| **MCP Data Agent** | MCP server exposing CRM/ticket/database tools to LLMs | [Repo](https://github.com/NathanMaine/mcp-conversational-data-agent) |
 | **Fairness Governor** | Weighted round-robin allocation with skew-ratio detection | [Repo](https://github.com/NathanMaine/multi-agent-fairness-governor) |
 
 Full suite: [agentic-ai-portfolio](https://github.com/NathanMaine/agentic-ai-portfolio)
